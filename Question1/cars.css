@@ -1,0 +1,23 @@
+.hidden {
+  display: none;
+}
+
+#car-info {
+  margin: 20px;
+  text-align: center;
+}
+
+#car-img {
+  width: 300px;
+  height: auto;
+  border: 2px solid #333;
+}
+
+#guess-ui {
+  margin-top: 15px;
+}
+
+button.disabled {
+  background-color: grey;
+  cursor: not-allowed;
+}
